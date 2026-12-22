@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<!-- Source for assets/share-preview.jpg (the link preview). Open at 1200x630 and screenshot to regenerate. -->
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Quicksand:wght@500;600;700&display=block" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { width: 1200px; height: 630px; overflow: hidden; position: relative; font-family: Quicksand, sans-serif; color: #fff;
+    background: url(../assets/crossroads.jpg) 50% 12% / 1320px auto; }
+  /* Same dusk tint as the site, heavier on the left so the box reads */
+  .tint { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(16,0,44,.5), rgba(16,0,44,.12) 55%, rgba(16,0,44,0)); }
+  .thornwell { position: absolute; right: -52px; top: 2px; width: 700px; filter: drop-shadow(0 14px 22px rgba(16,0,44,.5)); }
+  .box { position: absolute; left: 56px; top: 126px; width: 640px; padding: 58px 44px 40px; border-radius: 28px;
+    background: linear-gradient(160deg, rgba(58,17,105,.95), rgba(22,3,54,.95)); border: 2px solid rgba(229,205,254,.28); box-shadow: 0 24px 60px rgba(16,0,44,.5); }
+  .tag { position: absolute; left: 40px; top: -24px; padding: 11px 24px; border-radius: 99px; font-weight: 700; font-size: 22px;
+    background: linear-gradient(180deg, #C757D8, #9A00B2); box-shadow: 0 6px 18px rgba(16,0,44,.45); }
+  h1 { font: 500 68px/1.1 Cinzel, serif; letter-spacing: .02em; }
+  p { margin-top: 22px; font-weight: 600; font-size: 30px; line-height: 1.35; color: #e6e0ee; }
+  .url { margin-top: 26px; font-weight: 700; font-size: 26px; color: #e5cdfe; }
+</style>
+</head>
+<body>
+  <div class="tint"></div>
+  <div class="box">
+    <div class="tag">Thornwell, the Talking Cactus</div>
+    <h1>Thornwell's<br />Crossroads</h1>
+    <p>Let him size you up and point you down your path in Neverland.</p>
+    <div class="url">thornwell.neverland.money</div>
+  </div>
+  <img class="thornwell" src="../assets/thornwell.png" alt="" />
+</body>
+</html>

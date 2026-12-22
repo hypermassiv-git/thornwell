@@ -63,7 +63,7 @@ const BRAND = {
     fileName: "neverland-sorting",     // -> neverland-sorting-mermaid.png
     shareTitle: "Thornwell read me at the Neverland crossroads",
     // Where "Share on X" sends people (the quiz microsite itself), no protocol.
-    linkUrl: "thornwell.vercel.app",
+    linkUrl: "thornwell.neverland.money",
     // Preset comment used when posting the pass to X.
     tweetText: (name, territory) =>
       `Thornwell the Talking Cactus pointed me down the path to ${territory}. I'm a ${name}. Which path is yours?`,
